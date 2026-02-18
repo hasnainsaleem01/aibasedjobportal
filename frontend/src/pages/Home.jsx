@@ -14,30 +14,44 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <div className="relative bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 overflow-hidden">
+      <div className="relative bg-gradient-to-br from-blue-900 via-blue-700 to-blue-500 overflow-hidden">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo0_-E8NsC_jUAaEgWyZ0cZnQ9Aflt-eHJZIBcDqd1dh6Cp5PCU8ynBFa2eU4WAKK6a1eGv7neSLVxx0yXPFU1d4Npqi3kZie-yG5qpq_kWQDaQqNpjsyemeflphsCzgtCs4C4sQQ=s1360-w1360-h1020-rw" 
+            alt="MNSUET University" 
+            className="w-full h-full object-cover"
+            onError={(e) => {
+              e.currentTarget.style.display = 'none';
+            }}
+          />
+          {/* Light Overlay for text readability while keeping image visible */}
+          <div className="absolute inset-0 bg-gradient-to-br from-blue-900/40 via-blue-800/35 to-blue-700/30"></div>
+        </div>
+        
         {/* Animated Background Elements */}
-        <div className="absolute inset-0 opacity-20">
+        <div className="absolute inset-0 opacity-10">
           <div className="absolute top-20 left-10 w-72 h-72 bg-white rounded-full mix-blend-overlay filter blur-3xl animate-pulse"></div>
           <div className="absolute top-40 right-20 w-96 h-96 bg-blue-300 rounded-full mix-blend-overlay filter blur-3xl animate-pulse delay-1000"></div>
-          <div className="absolute bottom-20 left-1/2 w-80 h-80 bg-purple-300 rounded-full mix-blend-overlay filter blur-3xl animate-pulse delay-2000"></div>
+          <div className="absolute bottom-20 left-1/2 w-80 h-80 bg-blue-400 rounded-full mix-blend-overlay filter blur-3xl animate-pulse delay-2000"></div>
         </div>
 
         <div className="relative container mx-auto px-4 py-24 md:py-32">
           <div className="text-center">
             {/* Badge */}
-            <div className="inline-flex items-center px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white font-semibold mb-6 animate-bounce">
+            <div className="inline-flex items-center px-4 py-2 bg-white/30 backdrop-blur-md rounded-full text-white font-semibold mb-6 animate-bounce drop-shadow-xl border border-white/40">
     
               <span>AI-Powered Career Acceleration</span>
             </div>
 
-            <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+            <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight drop-shadow-2xl">
               Land Your Dream Job<br />
-              <span className="bg-gradient-to-r from-yellow-300 to-orange-400 text-transparent bg-clip-text">
+              <span className="bg-gradient-to-r from-yellow-300 to-yellow-400 text-transparent bg-clip-text drop-shadow-lg">
                 with AI Guidance
               </span>
             </h1>
             
-            <p className="text-xl md:text-2xl text-indigo-100 mb-10 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-xl md:text-2xl text-white mb-10 max-w-3xl mx-auto leading-relaxed drop-shadow-lg font-semibold">
               Upload your CV, discover perfect matches, and get personalized AI recommendations 
               to bridge your skill gaps before applying. Transform your job search today!
             </p>
@@ -45,7 +59,7 @@ const Home = () => {
             <div className="flex flex-col sm:flex-row justify-center gap-4 mb-12">
               <Link
                 to="/register"
-                className="group bg-white text-indigo-600 px-10 py-5 rounded-xl text-lg font-bold hover:bg-yellow-300 transition transform hover:scale-105 shadow-2xl"
+                className="group bg-white text-blue-700 px-10 py-5 rounded-xl text-lg font-bold hover:bg-yellow-300 transition transform hover:scale-105 shadow-2xl"
               >
                 <span className="flex items-center justify-center">
                   Get Started Free
@@ -56,27 +70,27 @@ const Home = () => {
               </Link>
               <Link
                 to="/jobs"
-                className="bg-indigo-800/50 backdrop-blur-sm text-white px-10 py-5 rounded-xl text-lg font-bold hover:bg-indigo-800/70 transition border-2 border-white/30 shadow-2xl"
+                className="bg-blue-800/50 backdrop-blur-sm text-white px-10 py-5 rounded-xl text-lg font-bold hover:bg-blue-800/70 transition border-2 border-white/30 shadow-2xl"
               >
                 Browse Jobs
               </Link>
             </div>
 
             {/* Social Proof */}
-            <div className="flex flex-wrap justify-center items-center gap-8 text-white/90">
-              <div className="text-center">
-                <div className="text-3xl font-bold">1000+</div>
-                <div className="text-sm">Active Users</div>
+            <div className="flex flex-wrap justify-center items-center gap-8 text-white">
+              <div className="text-center bg-white/10 backdrop-blur-sm px-6 py-3 rounded-xl">
+                <div className="text-3xl font-bold drop-shadow-lg">1000+</div>
+                <div className="text-sm drop-shadow-md">Active Users</div>
               </div>
               <div className="hidden sm:block h-12 w-px bg-white/30"></div>
-              <div className="text-center">
-                <div className="text-3xl font-bold">500+</div>
-                <div className="text-sm">Jobs Posted</div>
+              <div className="text-center bg-white/10 backdrop-blur-sm px-6 py-3 rounded-xl">
+                <div className="text-3xl font-bold drop-shadow-lg">500+</div>
+                <div className="text-sm drop-shadow-md">Jobs Posted</div>
               </div>
               <div className="hidden sm:block h-12 w-px bg-white/30"></div>
-              <div className="text-center">
-                <div className="text-3xl font-bold">95%</div>
-                <div className="text-sm">Match Accuracy</div>
+              <div className="text-center bg-white/10 backdrop-blur-sm px-6 py-3 rounded-xl">
+                <div className="text-3xl font-bold drop-shadow-lg">95%</div>
+                <div className="text-sm drop-shadow-md">Match Accuracy</div>
               </div>
             </div>
           </div>
@@ -150,10 +164,10 @@ const Home = () => {
             </div>
 
             {/* Feature 3 */}
-            <div className="group relative bg-gradient-to-br from-purple-50 to-pink-100 p-8 rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-purple-200 rounded-full filter blur-3xl opacity-50 group-hover:opacity-75 transition"></div>
+            <div className="group relative bg-gradient-to-br from-blue-50 to-cyan-100 p-8 rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-blue-200 rounded-full filter blur-3xl opacity-50 group-hover:opacity-75 transition"></div>
               <div className="relative">
-                <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mb-6 transform group-hover:rotate-6 transition">
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-cyan-600 rounded-2xl flex items-center justify-center mb-6 transform group-hover:rotate-6 transition">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
@@ -163,7 +177,7 @@ const Home = () => {
                   Get detailed learning paths, course recommendations, 30-day skill plans, and 
                   project ideas to close your skill gaps before applying.
                 </p>
-                <div className="mt-6 flex items-center text-purple-600 font-semibold">
+                <div className="mt-6 flex items-center text-blue-600 font-semibold">
                   <span>Learn more</span>
                   <svg className="w-4 h-4 ml-2 group-hover:translate-x-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -215,7 +229,7 @@ const Home = () => {
             {/* Step 1 */}
             <div className="relative">
               <div className="text-center">
-                <div className="w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold shadow-xl">
+                <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-800 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold shadow-xl">
                   1
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Upload Your CV</h3>
@@ -275,7 +289,7 @@ const Home = () => {
             <div>
               <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
                 Stop Applying Blindly.<br />
-                <span className="text-indigo-600">Start Applying Smart.</span>
+                <span className="text-blue-700">Start Applying Smart.</span>
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 Most job seekers waste time applying to jobs they're not qualified for. 
@@ -309,8 +323,8 @@ const Home = () => {
                 </div>
 
                 <div className="flex items-start">
-                  <div className="flex-shrink-0 w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
-                    <svg className="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                    <svg className="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
                   </div>
@@ -323,7 +337,7 @@ const Home = () => {
             </div>
 
             <div className="relative">
-              <div className="bg-gradient-to-br from-indigo-100 to-purple-100 rounded-3xl p-8 shadow-2xl">
+              <div className="bg-gradient-to-br from-blue-100 to-blue-200 rounded-3xl p-8 shadow-2xl">
                 <div className="bg-white rounded-2xl p-6 mb-4 shadow-lg">
                   <div className="flex items-center mb-4">
                     <div className="w-3 h-3 rounded-full bg-red-500 mr-2"></div>
@@ -346,7 +360,7 @@ const Home = () => {
                   <div className="bg-white rounded-xl p-4 shadow-lg">
                     <div className="text-3xl mb-2">🎯</div>
                     <div className="text-sm text-gray-600">Skills Matched</div>
-                    <div className="text-2xl font-bold text-indigo-600">12/16</div>
+                    <div className="text-2xl font-bold text-blue-700">12/16</div>
                   </div>
                   <div className="bg-white rounded-xl p-4 shadow-lg">
                     <div className="text-3xl mb-2">📈</div>
@@ -362,7 +376,7 @@ const Home = () => {
       </div>
 
       {/* CTA Section */}
-      <div className="relative py-24 bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 overflow-hidden">
+      <div className="relative py-24 bg-gradient-to-br from-blue-900 via-blue-700 to-blue-500 overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
@@ -372,7 +386,7 @@ const Home = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Land Your Dream Job?
           </h2>
-          <p className="text-xl text-indigo-100 mb-12 max-w-2xl mx-auto">
+          <p className="text-xl text-blue-100 mb-12 max-w-2xl mx-auto">
             Join thousands of job seekers who are using AI to accelerate their careers. 
             Start your journey today - it's completely free!
           </p>
@@ -380,7 +394,7 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row justify-center gap-6 mb-12">
             <Link
               to="/register"
-              className="group bg-white text-indigo-600 px-12 py-5 rounded-xl text-lg font-bold hover:bg-yellow-300 transition transform hover:scale-105 shadow-2xl"
+              className="group bg-white text-blue-700 px-12 py-5 rounded-xl text-lg font-bold hover:bg-yellow-300 transition transform hover:scale-105 shadow-2xl"
             >
               <span className="flex items-center justify-center">
                 Create Free Account

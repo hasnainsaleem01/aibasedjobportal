@@ -26,7 +26,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
             <div className="relative">
-              <div className="w-10 h-10 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-xl flex items-center justify-center shadow-lg transform group-hover:rotate-6 transition duration-300">
+              <div className="w-10 h-10 bg-gradient-to-br from-blue-700 to-blue-900 rounded-xl flex items-center justify-center shadow-lg transform group-hover:rotate-6 transition duration-300">
                 <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
@@ -34,7 +34,7 @@ const Navbar = () => {
               <div className="absolute -top-1 -right-1 w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
             </div>
             <div>
-              <span className="text-xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 text-transparent bg-clip-text">
+              <span className="text-xl font-bold bg-gradient-to-r from-blue-700 to-blue-900 text-transparent bg-clip-text">
               SmartMnsuet Job Portal
               </span>
               <div className="text-xs text-gray-500 -mt-1"> <span className='text-lg text-blue-800 font-bold'>Powered </span> by AI</div>
@@ -47,8 +47,8 @@ const Navbar = () => {
               to="/"
               className={`px-4 py-2 rounded-lg font-medium transition ${
                 isActive('/') 
-                  ? 'bg-indigo-50 text-indigo-600' 
-                  : 'text-gray-700 hover:bg-gray-50 hover:text-indigo-600'
+                  ? 'bg-blue-50 text-blue-700' 
+                  : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
               }`}
             >
               <span className="flex items-center">
@@ -63,8 +63,8 @@ const Navbar = () => {
               to="/jobs"
               className={`px-4 py-2 rounded-lg font-medium transition ${
                 isActive('/jobs') 
-                  ? 'bg-indigo-50 text-indigo-600' 
-                  : 'text-gray-700 hover:bg-gray-50 hover:text-indigo-600'
+                  ? 'bg-blue-50 text-blue-700' 
+                  : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
               }`}
             >
               <span className="flex items-center">
@@ -81,8 +81,8 @@ const Navbar = () => {
                   to="/dashboard"
                   className={`px-4 py-2 rounded-lg font-medium transition ${
                     isActive('/dashboard') 
-                      ? 'bg-indigo-50 text-indigo-600' 
-                      : 'text-gray-700 hover:bg-gray-50 hover:text-indigo-600'
+                      ? 'bg-blue-50 text-blue-700' 
+                      : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
                   }`}
                 >
                   <span className="flex items-center">
@@ -97,8 +97,8 @@ const Navbar = () => {
                   to="/recommendations"
                   className={`px-4 py-2 rounded-lg font-medium transition relative ${
                     isActive('/recommendations') 
-                      ? 'bg-indigo-50 text-indigo-600' 
-                      : 'text-gray-700 hover:bg-gray-50 hover:text-indigo-600'
+                      ? 'bg-blue-50 text-blue-700' 
+                      : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
                   }`}
                 >
                   <span className="flex items-center">
@@ -115,8 +115,8 @@ const Navbar = () => {
                     to="/my-applications"
                     className={`px-4 py-2 rounded-lg font-medium transition ${
                       isActive('/my-applications') 
-                        ? 'bg-indigo-50 text-indigo-600' 
-                        : 'text-gray-700 hover:bg-gray-50 hover:text-indigo-600'
+                        ? 'bg-blue-50 text-blue-700' 
+                        : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
                     }`}
                   >
                     <span className="flex items-center">
@@ -133,8 +133,8 @@ const Navbar = () => {
                     to="/my-jobs"
                     className={`px-4 py-2 rounded-lg font-medium transition ${
                       isActive('/my-jobs') 
-                        ? 'bg-purple-50 text-purple-600' 
-                        : 'text-gray-700 hover:bg-gray-50 hover:text-purple-600'
+                        ? 'bg-blue-50 text-blue-700' 
+                        : 'text-gray-700 hover:bg-gray-50 hover:text-blue-700'
                     }`}
                   >
                     <span className="flex items-center">
@@ -177,7 +177,7 @@ const Navbar = () => {
                   className="flex items-center space-x-3 px-3 py-2 rounded-lg hover:bg-gray-50 transition"
                 >
                   <div className="relative">
-                    <div className="w-10 h-10 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-full flex items-center justify-center text-white font-bold shadow-lg">
+                    <div className="w-10 h-10 bg-gradient-to-br from-blue-700 to-blue-900 rounded-full flex items-center justify-center text-white font-bold shadow-lg">
                       {user?.name?.charAt(0).toUpperCase()}
                     </div>
                     <div className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-white"></div>
@@ -197,7 +197,7 @@ const Navbar = () => {
                       <div className="font-semibold text-gray-900">{user?.name}</div>
                       <div className="text-sm text-gray-500">{user?.email}</div>
                       <div className="mt-1">
-                        <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800 capitalize">
+                        <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800 capitalize">
                           {user?.role}
                         </span>
                       </div>
@@ -243,13 +243,13 @@ const Navbar = () => {
               <>
                 <Link
                   to="/login"
-                  className="px-6 py-2.5 text-indigo-600 font-semibold hover:bg-indigo-50 rounded-lg transition"
+                  className="px-6 py-2.5 text-blue-700 font-semibold hover:bg-blue-50 rounded-lg transition"
                 >
                   Login
                 </Link>
                 <Link
                   to="/register"
-                  className="px-6 py-2.5 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition"
+                  className="px-6 py-2.5 bg-gradient-to-r from-blue-700 to-blue-900 text-white font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition"
                 >
                   Get Started
                 </Link>
@@ -279,7 +279,7 @@ const Navbar = () => {
               <Link
                 to="/"
                 className={`block px-4 py-3 rounded-lg font-medium transition ${
-                  isActive('/') ? 'bg-indigo-50 text-indigo-600' : 'text-gray-700 hover:bg-gray-50'
+                  isActive('/') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                 }`}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -288,7 +288,7 @@ const Navbar = () => {
               <Link
                 to="/jobs"
                 className={`block px-4 py-3 rounded-lg font-medium transition ${
-                  isActive('/jobs') ? 'bg-indigo-50 text-indigo-600' : 'text-gray-700 hover:bg-gray-50'
+                  isActive('/jobs') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                 }`}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -300,7 +300,7 @@ const Navbar = () => {
                   <Link
                     to="/dashboard"
                     className={`block px-4 py-3 rounded-lg font-medium transition ${
-                      isActive('/dashboard') ? 'bg-indigo-50 text-indigo-600' : 'text-gray-700 hover:bg-gray-50'
+                      isActive('/dashboard') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                     }`}
                     onClick={() => setIsMenuOpen(false)}
                   >
@@ -309,7 +309,7 @@ const Navbar = () => {
                   <Link
                     to="/recommendations"
                     className={`block px-4 py-3 rounded-lg font-medium transition ${
-                      isActive('/recommendations') ? 'bg-indigo-50 text-indigo-600' : 'text-gray-700 hover:bg-gray-50'
+                      isActive('/recommendations') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                     }`}
                     onClick={() => setIsMenuOpen(false)}
                   >
@@ -319,7 +319,7 @@ const Navbar = () => {
                     <Link
                       to="/my-applications"
                       className={`block px-4 py-3 rounded-lg font-medium transition ${
-                        isActive('/my-applications') ? 'bg-indigo-50 text-indigo-600' : 'text-gray-700 hover:bg-gray-50'
+                        isActive('/my-applications') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                       }`}
                       onClick={() => setIsMenuOpen(false)}
                     >
@@ -330,7 +330,7 @@ const Navbar = () => {
                     <Link
                       to="/my-jobs"
                       className={`block px-4 py-3 rounded-lg font-medium transition ${
-                        isActive('/my-jobs') ? 'bg-purple-50 text-purple-600' : 'text-gray-700 hover:bg-gray-50'
+                        isActive('/my-jobs') ? 'bg-blue-50 text-blue-700' : 'text-gray-700 hover:bg-gray-50'
                       }`}
                       onClick={() => setIsMenuOpen(false)}
                     >
@@ -373,14 +373,14 @@ const Navbar = () => {
                 <div className="space-y-2">
                   <Link
                     to="/login"
-                    className="block px-4 py-3 text-center text-indigo-600 font-semibold hover:bg-indigo-50 rounded-lg transition"
+                    className="block px-4 py-3 text-center text-blue-700 font-semibold hover:bg-blue-50 rounded-lg transition"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     Login
                   </Link>
                   <Link
                     to="/register"
-                    className="block px-4 py-3 text-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold rounded-lg transition"
+                    className="block px-4 py-3 text-center bg-gradient-to-r from-blue-700 to-blue-900 text-white font-semibold rounded-lg transition"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     Get Started
